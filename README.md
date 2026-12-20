@@ -64,5 +64,4 @@ This project focuses on introductory computational text analysis. Word frequency
 Author
 
 Adesoji Folakemi
-
 Linguistics | Computational Linguistics | African Language Technology
